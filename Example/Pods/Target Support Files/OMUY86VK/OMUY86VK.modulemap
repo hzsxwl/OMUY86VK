@@ -1,0 +1,6 @@
+framework module OMUY86VK {
+  umbrella header "OMUY86VK-umbrella.h"
+
+  export *
+  module * { export * }
+}

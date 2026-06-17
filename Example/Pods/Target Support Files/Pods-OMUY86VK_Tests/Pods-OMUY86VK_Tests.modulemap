@@ -1,0 +1,6 @@
+framework module Pods_OMUY86VK_Tests {
+  umbrella header "Pods-OMUY86VK_Tests-umbrella.h"
+
+  export *
+  module * { export * }
+}

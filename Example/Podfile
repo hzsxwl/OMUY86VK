@@ -1,0 +1,13 @@
+use_frameworks!
+
+platform :ios, '10.0'
+
+target 'OMUY86VK_Example' do
+  pod 'OMUY86VK', :path => '../'
+
+  target 'OMUY86VK_Tests' do
+    inherit! :search_paths
+
+    
+  end
+end
